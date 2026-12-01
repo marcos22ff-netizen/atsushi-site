@@ -96,6 +96,7 @@
 
   .mural__topo p {
     margin-top: 14px;
+    font-size: 17px;
   }
 
   .mural__dica {
@@ -122,11 +123,11 @@
   }
 
   .polaroid figcaption {
-    font-size: 13px;
+    font-size: 15px;
   }
 
   .polaroid cite {
-    font-size: 12px;
+    font-size: 13px;
   }
 }
 
@@ -147,10 +148,10 @@
   }
 
   .polaroid figcaption {
-    font-size: clamp(17px, 1.2vw, 21px);
+    font-size: clamp(19px, 1.35vw, 23px);
   }
 
   .polaroid cite {
-    font-size: 14px;
+    font-size: 15px;
   }
 }

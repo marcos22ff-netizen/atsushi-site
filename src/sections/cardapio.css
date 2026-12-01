@@ -91,7 +91,7 @@
   flex: 1;
   font-family: var(--ff-display);
   font-weight: 400;
-  font-size: clamp(18px, 1.35vw, 22px);
+  font-size: clamp(20px, 1.5vw, 26px);
   line-height: 1.05;
 }
 
@@ -103,7 +103,7 @@
 
 .prato__info {
   margin-top: 8px;
-  font-size: 12px;
+  font-size: 14px;
   font-weight: 700;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -112,7 +112,7 @@
 
 .prato__desc {
   margin-top: 6px;
-  font-size: 14.5px;
+  font-size: 16.5px;
   line-height: 1.35;
   font-weight: 500;
 }
@@ -128,7 +128,7 @@
   background: var(--cor-hero);
   color: var(--cor-papel);
   font-family: var(--ff-display);
-  font-size: 13px;
+  font-size: 15px;
   rotate: 10deg;
 }
 
@@ -183,7 +183,7 @@
   }
 
   .prato__desc {
-    font-size: clamp(16px, 1.1vw, 20px);
+    font-size: clamp(18px, 1.2vw, 22px);
   }
 
   .prato__selo {

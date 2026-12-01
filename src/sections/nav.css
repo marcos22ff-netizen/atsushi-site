@@ -18,9 +18,9 @@
   justify-self: start;
   display: inline-flex;
   align-items: center;
-  gap: 8px;
-  height: 54px;
-  padding: 0 20px;
+  gap: 10px;
+  height: 60px;
+  padding: 0 22px;
   border: 2.5px solid var(--cor-tinta);
   border-radius: 999px;
   background: var(--cor-hero);
@@ -33,14 +33,14 @@
 }
 
 .nav__logo span {
-  font-size: 19px;
+  font-size: 22px;
   letter-spacing: 0.03em;
   color: var(--cor-acento);
 }
 
 .nav__logo img {
-  width: 36px;
-  height: 36px;
+  width: 46px;
+  height: 46px;
   object-fit: cover;
   border-radius: 50%;
 }
@@ -53,14 +53,14 @@
 .nav__links a {
   display: inline-flex;
   align-items: center;
-  height: 54px;
-  padding: 0 28px;
+  height: 60px;
+  padding: 0 30px;
   border: 3px solid var(--cor-tinta);
   border-radius: 999px;
   background: var(--cor-papel);
   color: var(--cor-tinta);
   font-weight: 700;
-  font-size: 17px;
+  font-size: 18px;
   letter-spacing: 0.06em;
   text-transform: uppercase;
   text-decoration: none;
@@ -79,15 +79,30 @@
 
 .nav__cta {
   justify-self: end;
-  height: 58px;
-  padding: 0 30px;
-  font-size: 17px;
+  height: 64px;
+  padding: 0 32px;
+  font-size: 18px;
   box-shadow: 0 0.4em 1em -0.35em color-mix(in srgb, var(--cor-tinta) 55%, transparent);
   rotate: var(--r);
 }
 
 .nav__cta {
   transition: border-color 0.3s, box-shadow 0.2s, scale 0.2s;
+}
+
+.nav__whatsapp {
+  width: 25px;
+  height: 25px;
+  flex: none;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.nav__cta__short {
+  display: none;
 }
 
 @media (min-width: 1100px) {
@@ -111,7 +126,7 @@
   }
 
   .nav__logo span {
-    font-size: clamp(22px, 1.5vw, 30px);
+    font-size: clamp(25px, 1.7vw, 32px);
   }
 
   .nav__links {
@@ -121,13 +136,18 @@
   .nav__links a {
     height: clamp(60px, 4.2vw, 78px);
     padding-inline: clamp(24px, 2vw, 40px);
-    font-size: clamp(17px, 1.1vw, 22px);
+    font-size: clamp(19px, 1.2vw, 23px);
   }
 
   .nav__cta {
     height: clamp(62px, 4.2vw, 78px);
     padding-inline: clamp(24px, 2vw, 40px);
-    font-size: clamp(17px, 1.1vw, 22px);
+    font-size: clamp(19px, 1.2vw, 23px);
+  }
+
+  .nav__whatsapp {
+    width: clamp(26px, 1.8vw, 34px);
+    height: clamp(26px, 1.8vw, 34px);
   }
 }
 
@@ -155,24 +175,39 @@
   }
 
   .nav__logo {
-    height: 46px;
-    font-size: 18px;
-    padding: 0 10px;
+    height: 54px;
+    font-size: 20px;
+    padding: 0 9px;
     gap: 6px;
   }
 
   .nav__logo img {
-    width: 30px;
-    height: 30px;
+    width: 40px;
+    height: 40px;
   }
 
   .nav__logo span {
-    font-size: 16px;
+    font-size: 17px;
   }
 
   .nav__cta {
-    height: 48px;
-    padding: 0 13px;
-    font-size: 12px;
+    height: 56px;
+    min-width: 56px;
+    padding: 0 14px;
+    gap: 8px;
+    font-size: 15px;
+  }
+
+  .nav__cta__long {
+    display: none;
+  }
+
+  .nav__cta__short {
+    display: inline;
+  }
+
+  .nav__whatsapp {
+    width: 24px;
+    height: 24px;
   }
 }

@@ -18,7 +18,7 @@ html.lenis body {
 body {
   margin: 0;
   font-family: var(--ff-texto);
-  font-size: 17px;
+  font-size: 18px;
   line-height: 1.45;
   color: var(--cor-tinta);
   background: var(--cor-hero);
@@ -64,13 +64,13 @@ button {
   align-items: center;
   justify-content: center;
   gap: 0.5em;
-  height: 48px;
-  padding: 0 24px;
+  height: 56px;
+  padding: 0 28px;
   border: 2.5px solid var(--cor-tinta);
   border-radius: 999px;
   font-family: var(--ff-texto);
   font-weight: 700;
-  font-size: 15px;
+  font-size: 17px;
   letter-spacing: 0.02em;
   text-decoration: none;
   white-space: nowrap;
@@ -134,8 +134,8 @@ button {
   }
 
   .botao {
-    height: clamp(54px, 3.8vw, 68px);
-    padding-inline: clamp(26px, 2vw, 40px);
-    font-size: clamp(17px, 1vw, 20px);
+    height: clamp(60px, 4vw, 72px);
+    padding-inline: clamp(30px, 2.2vw, 44px);
+    font-size: clamp(18px, 1.1vw, 22px);
   }
 }

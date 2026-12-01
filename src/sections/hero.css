@@ -243,8 +243,8 @@
 }
 
 .ponto {
-  width: 9px;
-  height: 9px;
+  width: 12px;
+  height: 12px;
   border-radius: 50%;
   background: var(--cor-acento);
   box-shadow: 0 0 0 0 color-mix(in srgb, var(--cor-acento) 70%, transparent);
@@ -303,20 +303,20 @@
   .hero__etiqueta {
     left: 6vw;
     top: 31%;
-    font-size: 12px;
+    font-size: 14px;
   }
 
   .selo {
     right: 6vw;
     top: auto;
-    bottom: 170px;
-    width: 86px;
+    bottom: 215px;
+    width: 98px;
   }
 
   .hero__frase {
     bottom: 104px;
-    max-width: 26ch;
-    font-size: 16px;
+    max-width: 23ch;
+    font-size: 18px;
   }
 
   .hero__pedido {

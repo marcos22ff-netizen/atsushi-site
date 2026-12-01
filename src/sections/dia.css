@@ -145,12 +145,12 @@
 
   .hora__titulo {
     margin-top: 1vh;
-    font-size: 26px;
+    font-size: 29px;
   }
 
   .hora__texto {
     margin-top: 10px;
-    font-size: 15px;
+    font-size: 17px;
   }
 
   .hora__fotos {
@@ -179,9 +179,9 @@
   }
 
   .dia__horas button {
-    height: 44px;
-    padding: 0 13px;
-    font-size: 13px;
+    min-height: 50px;
+    padding: 0 16px;
+    font-size: 15px;
   }
 }
 
