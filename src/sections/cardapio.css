@@ -157,3 +157,37 @@
     bottom: 5vh;
   }
 }
+
+@media (min-width: 761px) {
+  .cardapio__palco {
+    min-height: 700px;
+  }
+
+  .prato {
+    width: clamp(280px, 22vw, 400px);
+    padding: clamp(16px, 1.4vw, 26px);
+    padding-bottom: clamp(22px, 1.8vw, 32px);
+  }
+
+  .prato__topo {
+    margin-top: clamp(16px, 1.5vw, 24px);
+  }
+
+  .prato h3 {
+    font-size: clamp(22px, 1.7vw, 31px);
+  }
+
+  .prato__info {
+    margin-top: 10px;
+    font-size: clamp(14px, 0.9vw, 16px);
+  }
+
+  .prato__desc {
+    font-size: clamp(16px, 1.1vw, 20px);
+  }
+
+  .prato__selo {
+    font-size: 16px;
+    padding: 10px 15px;
+  }
+}

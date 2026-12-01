@@ -129,3 +129,28 @@
     font-size: 12px;
   }
 }
+
+@media (min-width: 761px) {
+  .mural__topo p {
+    font-size: clamp(18px, 1.4vw, 22px);
+  }
+
+  .mural__campo {
+    height: clamp(780px, 68vw, 1080px);
+    margin-top: clamp(48px, 5vh, 76px);
+  }
+
+  .polaroid {
+    width: clamp(260px, 21vw, 360px);
+    padding: clamp(14px, 1vw, 20px);
+    padding-bottom: clamp(20px, 1.5vw, 28px);
+  }
+
+  .polaroid figcaption {
+    font-size: clamp(17px, 1.2vw, 21px);
+  }
+
+  .polaroid cite {
+    font-size: 14px;
+  }
+}

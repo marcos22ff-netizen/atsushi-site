@@ -127,3 +127,15 @@ button {
     transition: none !important; /* 0,01 ms faria toda propriedade virar transição, e o fit mediria a palavra no tamanho antigo */
   }
 }
+
+@media (min-width: 761px) {
+  body {
+    font-size: clamp(18px, 1.05vw, 22px);
+  }
+
+  .botao {
+    height: clamp(54px, 3.8vw, 68px);
+    padding-inline: clamp(26px, 2vw, 40px);
+    font-size: clamp(17px, 1vw, 20px);
+  }
+}

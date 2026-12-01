@@ -326,3 +326,47 @@
     justify-content: space-between;
   }
 }
+
+@media (min-width: 761px) {
+  .hero__barca {
+    width: min(57vw, 1000px);
+  }
+
+  .hero__hashi,
+  .hero__hashi2 {
+    width: clamp(180px, 17vw, 320px);
+  }
+
+  .hero__pratinho {
+    width: clamp(150px, 14vw, 250px);
+  }
+
+  .hero__shoyu {
+    width: clamp(100px, 8vw, 160px);
+  }
+
+  .hero__etiqueta {
+    font-size: clamp(16px, 1.25vw, 20px);
+    padding: 12px 20px;
+  }
+
+  .selo {
+    width: clamp(130px, 11vw, 176px);
+  }
+
+  .moldura__rotulo {
+    font-size: 12px;
+  }
+
+  .moldura__rotulo--b {
+    font-size: 13px;
+  }
+
+  .hero__frase {
+    font-size: clamp(19px, 1.55vw, 26px);
+  }
+
+  .hero__hoje {
+    font-size: clamp(16px, 1vw, 19px);
+  }
+}

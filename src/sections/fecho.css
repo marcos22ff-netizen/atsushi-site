@@ -172,3 +172,47 @@
     font-size: 15px;
   }
 }
+
+@media (min-width: 761px) {
+  .comanda {
+    width: min(520px, 100%);
+  }
+
+  .comanda__papel {
+    padding: clamp(32px, 2.4vw, 48px) clamp(32px, 2.4vw, 48px) 56px;
+  }
+
+  .comanda__marca {
+    font-size: clamp(40px, 2.8vw, 54px);
+  }
+
+  .comanda__mesa {
+    font-size: 14px;
+    padding: 7px 12px;
+  }
+
+  .comanda__end {
+    font-size: clamp(14px, 0.95vw, 17px);
+  }
+
+  .comanda__horas li {
+    font-size: clamp(18px, 1.15vw, 22px);
+    padding-block: 8px;
+  }
+
+  .comanda__links a {
+    font-size: 17px;
+  }
+
+  .comanda__links .comanda__tel {
+    font-size: 16px;
+  }
+
+  .comanda__obrigado {
+    font-size: clamp(24px, 1.6vw, 30px);
+  }
+
+  .comanda__pe {
+    font-size: 14px;
+  }
+}

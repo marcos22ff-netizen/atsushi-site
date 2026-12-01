@@ -184,3 +184,31 @@
     font-size: 13px;
   }
 }
+
+@media (min-width: 761px) {
+  .hora__num {
+    font-size: clamp(140px, 17.5vw, 320px);
+  }
+
+  .hora__titulo {
+    font-size: clamp(36px, 3.5vw, 64px);
+  }
+
+  .hora__texto {
+    font-size: clamp(19px, 1.45vw, 24px);
+  }
+
+  .hora__fotos {
+    width: min(100%, 82svh);
+  }
+
+  .dia__horas {
+    gap: 14px;
+  }
+
+  .dia__horas button {
+    min-height: 50px;
+    padding-inline: 22px;
+    font-size: 16px;
+  }
+}
