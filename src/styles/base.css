@@ -130,12 +130,24 @@ button {
 
 @media (min-width: 761px) {
   body {
-    font-size: clamp(18px, 1.05vw, 22px);
+    font-size: clamp(19px, 1.1vw, 23px);
   }
 
   .botao {
-    height: clamp(60px, 4vw, 72px);
-    padding-inline: clamp(30px, 2.2vw, 44px);
-    font-size: clamp(18px, 1.1vw, 22px);
+    height: clamp(64px, 4vw, 76px);
+    padding-inline: clamp(32px, 2.3vw, 48px);
+    font-size: clamp(19px, 1.15vw, 23px);
+  }
+}
+
+@media (max-width: 760px) {
+  body {
+    font-size: 16px;
+  }
+
+  .botao {
+    height: 48px;
+    padding-inline: 20px;
+    font-size: 15px;
   }
 }

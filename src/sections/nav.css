@@ -175,27 +175,27 @@
   }
 
   .nav__logo {
-    height: 54px;
-    font-size: 20px;
-    padding: 0 9px;
-    gap: 6px;
+    height: 46px;
+    font-size: 16px;
+    padding: 0 8px;
+    gap: 5px;
   }
 
   .nav__logo img {
-    width: 40px;
-    height: 40px;
+    width: 34px;
+    height: 34px;
   }
 
   .nav__logo span {
-    font-size: 17px;
+    font-size: 14px;
   }
 
   .nav__cta {
-    height: 56px;
-    min-width: 56px;
-    padding: 0 14px;
-    gap: 8px;
-    font-size: 15px;
+    height: 46px;
+    min-width: 46px;
+    padding: 0 10px;
+    gap: 6px;
+    font-size: 12px;
   }
 
   .nav__cta__long {
@@ -207,8 +207,8 @@
   }
 
   .nav__whatsapp {
-    width: 24px;
-    height: 24px;
+    width: 20px;
+    height: 20px;
   }
 }
 
@@ -235,8 +235,8 @@
   }
 
   .nav__cta {
-    height: 58px;
-    padding-inline: 22px;
-    font-size: 17px;
+    height: 62px;
+    padding-inline: 24px;
+    font-size: 18px;
   }
 }
